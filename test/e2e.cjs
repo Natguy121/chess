@@ -2,7 +2,7 @@
 // Usage: node test/e2e.cjs [name filter]
 const { chromium } = require('playwright'), assert = require('node:assert/strict'), path = require('node:path');
 // Served over HTTP: Chromium can drop localStorage of file:// pages in throwaway test profiles when the machine is busy.
-let URL_; const html = require('node:fs').readFileSync(path.resolve(__dirname, '../elemental-chess.html'));
+let URL_; const html = require('node:fs').readFileSync(path.resolve(__dirname, '../index.html'));
 const server = require('node:http').createServer((q, r) => { r.setHeader('content-type', 'text/html'); r.end(html); });
 const PHONE = { viewport: { width: 390, height: 760 }, hasTouch: true, isMobile: true };
 const tests = {}, T = (n, o, f) => (tests[n] = [o, f]);

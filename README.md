@@ -2,13 +2,13 @@
 
 A two-player 3D chess game for one device. Pieces evolve into elemental versions by capturing, and every capture is a blaster shot.
 
-**To play, open `elemental-chess.html` in a browser.** It is one self-contained file: no server, no downloads. The game, score and settings are saved in the browser.
+**Play at https://natguy121.github.io/chess/**, or open `index.html` in a browser. It is one self-contained file: no server, no downloads. The game, score and settings are saved in the browser.
 
 ## Develop
 
 ```bash
 npm install
-npm run build      # bundles src/ into elemental-chess.html
+npm run build      # bundles src/ into index.html
 npm test           # rules: perft counts, every power, random games
 npm run test:e2e   # browser: full games by keyboard only and touch only, layouts, saving (needs Playwright)
 ```
