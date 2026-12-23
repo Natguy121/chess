@@ -1,0 +1,17 @@
+{
+  "name": "elemental-chess",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Two-player 3D chess with elemental evolutions",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test test/engine.test.mjs",
+    "test:e2e": "node build.mjs && node test/e2e.cjs"
+  },
+  "devDependencies": {
+    "@fontsource/chakra-petch": "^5.3.1",
+    "esbuild": "^0.28.2",
+    "three": "^0.188.0"
+  }
+}

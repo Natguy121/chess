@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Elemental Chess</title>
+<meta name="claude:search" content="Elemental Chess, a two-player 3D chess game on one device in a neon sci-fi arena at night. Pieces evolve into elemental versions after captures, and every capture is a blaster shot. Play in first person, on an orbiting 3D board or in flat 2D, with keyboard, mouse or touch.">
+<meta name="theme-color" content="#060914">
+<style>/*CSS*/</style>
+</head>
+<body>
+<div id="app" data-view="fp">
+  <header id="top">
+    <h1>Elemental <b>Chess</b></h1>
+    <div id="score" aria-label="Match score"></div>
+    <nav id="views" aria-label="View">
+      <button data-v="fp" title="First person (1)">1st<span>&nbsp;person</span></button><button data-v="3d" title="3D board (2)">3D<span>&nbsp;board</span></button><button data-v="2d" title="2D (3)">2D</button>
+    </nav>
+    <div id="tools">
+      <button id="bMute" class="ic" aria-label="Mute"></button>
+      <button id="bFull" class="ic" aria-label="Full screen"></button>
+      <button id="bMenu" class="ic" aria-label="Menu"></button>
+    </div>
+  </header>
+  <main id="main">
+    <section class="player b" id="pb"></section>
+    <div id="stage">
+      <canvas id="gl" aria-label="Game board"></canvas>
+      <div id="tint"></div><div id="fade"></div>
+      <div id="info"></div>
+      <canvas id="map" aria-label="Map of the board"></canvas>
+      <div id="xhair"><i></i><i></i><i></i><i></i><b></b></div>
+      <div id="aim"></div>
+      <div id="bottom"><div id="ctx"><button id="bWind">Wind push <kbd>G</kbd></button><button id="bSkip">Skip jump <kbd>X</kbd></button></div><div id="prompt"></div></div>
+      <div id="call" role="status" aria-live="assertive"></div>
+    </div>
+    <section class="player w" id="pw"></section>
+  </main>
+  <footer id="foot">
+    <div id="acts"><button id="bUndo">Undo</button><button id="bResign">Resign</button><button id="bRematch">Rematch</button><button id="bHelp">How to play</button></div>
+    <div id="keys"></div>
+    <div id="pad">
+      <div id="dpad" role="group" aria-label="Walk"><span>▲</span><span>▶</span><span>▼</span><span>◀</span><em></em></div>
+      <div id="btns">
+        <button id="tPrev" aria-label="Previous piece">◀ Piece</button><button id="tNext" aria-label="Next piece">Piece ▶</button>
+        <button id="tAim">Aim</button><button id="tFire" class="fire">Fire</button><button id="tMove" class="move">Move</button>
+      </div>
+    </div>
+  </footer>
+  <div id="over" class="card" role="dialog" hidden></div>
+  <div id="promo" class="card" role="dialog" aria-label="Choose a piece" hidden></div>
+  <div id="menu" class="sheet" role="dialog" aria-label="Menu" hidden></div>
+  <div id="help" class="sheet" role="dialog" aria-label="How to play" hidden></div>
+</div>
+<script type="module">/*JS*/</script>
+</body>
+</html>
